@@ -79,4 +79,4 @@ Selector de escenario · filtros de región y estado · 6 KPI · 3 gráficos (ba
 [Diseño](docs/diseno.md) · [Wireframe](docs/wireframe.svg) · [Diccionario de KPI](docs/indicadores.md) · [Validaciones](docs/validaciones.md) · [Hallazgos](docs/hallazgos.md) · [`validaciones.sql`](database/validaciones.sql)
 
 ## Video de demostración
-_Pega aquí el enlace._
+https://drive.google.com/file/d/1X4aRssefEv-1SHTIbrH1Q-C1dTKsjnqy/view?usp=sharing
