@@ -16,3 +16,14 @@ Consultas en `database/validaciones.sql` (V1–V10). Evidencia: capturas en `scr
 | V10 | Base + región África (sin resultados) | 0; la app muestra «Sin resultados» | _completar_ | screenshots/val-V10.png |
 
 Completa la columna «Observado» ejecutando el SQL y comparando con lo que muestra la app.
+
+## Evidencia visual
+
+### V1-V5: indicadores del escenario base
+![Validación de KPI del escenario base](../screenshots/val_1.png)
+
+### V6-V9: escenarios, comparación y simulador
+![Validación de escenarios y simulador](../screenshots/val_2.png)
+
+### Evidencia adicional de consulta SQL
+![Validación adicional de consulta](../screenshots/val_3.png)

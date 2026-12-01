@@ -1,0 +1,60 @@
+ evaluados 
+-----------
+        30
+(1 row)
+
+ seleccionados 
+---------------
+             8
+(1 row)
+
+ cumplimiento 
+--------------
+         26.7
+(1 row)
+
+ costo_medio 
+-------------
+        58.1
+(1 row)
+
+ valoracion_media 
+------------------
+             4.40
+(1 row)
+
+ escenario_id | seleccionados 
+--------------+---------------
+ base         |             8
+ cambio       |             9
+ conservacion |             8
+(3 rows)
+
+    pais    | efecto 
+------------+--------
+ Argentina  | Entra
+ Brasil     | Entra
+ Costa Rica | Entra
+ Chile      | Sale
+ Portugal   | Sale
+(5 rows)
+
+ pais | escenario_id | region | costo_diario | valoracion | escenario_id | region | costo_diario | valoracion 
+------+--------------+--------+--------------+------------+--------------+--------+--------------+------------
+(0 rows)
+
+ escenario_id | filas_crudas | filas_limpias 
+--------------+--------------+---------------
+ conservacion |           31 |            30
+(1 row)
+
+ count | round | round 
+-------+-------+-------
+    14 |  63.2 |  4.35
+(1 row)
+
+ count 
+-------
+     0
+(1 row)
+
