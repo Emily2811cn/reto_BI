@@ -134,7 +134,7 @@ export default function App() {
             <ResponsiveContainer width="100%" height={380}>
               <BarChart data={top} layout="vertical" margin={{ left: 20 }}>
                 <CartesianGrid strokeDasharray="3 3" horizontal={false} />
-                <XAxis type="number" domain={[0, 5]} /><YAxis type="category" dataKey="pais" width={95} />
+                <XAxis type="number" domain={[0, 5]} /><YAxis type="category" dataKey="pais" width={95} interval={0} tick={{ fontSize: 12 }} />
                 <Tooltip formatter={(x) => [x, "Valoración"]} />
                 <Bar dataKey="valoracion" onClick={(d) => setSel(d.pais)} cursor="pointer">
                   {top.map((r) => <Cell key={r.pais} fill={r.cumple ? COLOR.ok : COLOR.no} />)}
@@ -165,7 +165,7 @@ export default function App() {
           <ResponsiveContainer width="100%" height={300}>
             <BarChart data={data.comp}>
               <CartesianGrid strokeDasharray="3 3" vertical={false} />
-              <XAxis dataKey="region" tick={{ fontSize: 12 }} /><YAxis allowDecimals={false} /><Tooltip /><Legend />
+              <XAxis dataKey="region" interval={0} tick={{ fontSize: 11 }} /><YAxis allowDecimals={false} /><Tooltip /><Legend />
               <Bar dataKey="cumplen" name="Cumplen" stackId="a" fill={COLOR.ok} onClick={(d) => setRegion(d.region)} cursor="pointer" />
               <Bar dataKey="no_cumplen" name="No cumplen" stackId="a" fill={COLOR.no} onClick={(d) => setRegion(d.region)} cursor="pointer" />
             </BarChart>
