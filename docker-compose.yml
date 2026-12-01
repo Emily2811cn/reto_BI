@@ -1,0 +1,14 @@
+# Levanta PostgreSQL con los datos ya cargados (database/datos.sql)
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_DB: ${DB_NAME:-reto_bi}
+      POSTGRES_USER: ${DB_USER:-postgres}
+      POSTGRES_PASSWORD: ${DB_PASSWORD:?define DB_PASSWORD en .env}
+    ports: ["5432:5432"]
+    volumes:
+      - ./database/datos.sql:/docker-entrypoint-initdb.d/datos.sql:ro
+      - pgdata:/var/lib/postgresql/data
+volumes:
+  pgdata:
